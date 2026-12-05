@@ -16,7 +16,7 @@ class Solution {
 
         return ans;
     }
-    public boolean canPartitionKSubsets(int[] nums, int k) {  
+    public boolean canPartitionKSubsets(int[] nums, int k) {
         int sum = 0;
         for(int num : nums) sum += num;
 
