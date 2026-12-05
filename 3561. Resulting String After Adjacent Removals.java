@@ -8,7 +8,7 @@ class Solution {
     public String resultingString(String s) {
         int n = s.length();
         Stack<Character> st = new Stack<>();
-
+   
         for(int i = 0; i < n; i++){
             if(!st.isEmpty() && isAdjacent(st.peek(), s.charAt(i))) st.pop();
             else st.push(s.charAt(i));
