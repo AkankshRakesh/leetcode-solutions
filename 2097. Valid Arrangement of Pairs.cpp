@@ -10,7 +10,7 @@ public:
             outdegree[start]++;
             indegree[end]++;
         }
-    
+
         int startNode = pairs[0][0];
         for (auto& [node, _] : graph) {
             if (outdegree[node] > indegree[node]) {
