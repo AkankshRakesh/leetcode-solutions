@@ -37,6 +37,6 @@ class Solution {
 
         int res = dfs(hamsters, 0, 0, 0, dp);
         if(res == Integer.MAX_VALUE) return -1;
-        return res;  
+        return res;
     }
 }   
