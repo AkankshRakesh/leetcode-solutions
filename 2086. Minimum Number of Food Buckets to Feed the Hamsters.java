@@ -25,8 +25,7 @@ class Solution {
                 int notPick = dfs(s, index + 1, 0, 0, dp);
                 res = Math.min(pick, notPick);
             }
-        }
-
+        }    
         return dp[index][mustPlace][lastPlaced] = res;
     }
     public int minimumBuckets(String hamsters) {
