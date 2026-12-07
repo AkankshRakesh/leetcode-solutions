@@ -39,4 +39,4 @@ class Solution {
         if(res == Integer.MAX_VALUE) return -1;
         return res;
     }
-}
+}   
