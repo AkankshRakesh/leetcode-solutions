@@ -50,4 +50,4 @@ public:
         if (res == INT_MAX) return -1;
         return res;
     }   
-};
+};   
