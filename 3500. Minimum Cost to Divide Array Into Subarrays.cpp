@@ -15,7 +15,7 @@ class Solution {
             for (int j = 0; j < i; ++j) {
                 long val =
                     f[j] + s[i] * (c[i] - c[j]) + (long) k * (c[n] - c[j]);
-                f[i] = Math.min(f[i], val);  
+                f[i] = Math.min(f[i], val);
             }
         }
         return f[n];
