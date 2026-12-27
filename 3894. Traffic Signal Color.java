@@ -5,4 +5,4 @@ class Solution {
         else if(timer > 30 && timer <= 90) return "Red";
         return "Invalid";
     }
-}
+}  
